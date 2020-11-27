@@ -9,6 +9,10 @@ También podemos previsualizar datos (directamente con URL) desde aquí: [http:/
 - .fit ?¿? Garmin y Strava lo usan, son formatos de garmin para guardar las rutas. No es de fácil manejo para nosotros.
 
 
-La opción elegida es GeoJSON. Vamos a centrarnos en los siguientes pasos:
+La opción elegida es GeoJSON, las rutas estarán referenciadas como **LineString** o **MultiLineString**. Vamos a centrarnos en los siguientes pasos:
+
+* Subir las rutas al servidor.
 
 * ¿Cómo convertir otros formatos a GeoJSON?: El siguiente repositorio mantiene una librería para realizar este tipo de conversiones que puede ejecutarse con Node.js: https://github.com/tmcw/togeojson
+
+* Mostrar las rutas en un mapa. De nuevo varias opciones (Leaflet, Google Maps, Mapbox...) Parece que la opción sencilla y gratuita es Leaflet, especialmente con el tutorial de añadir [GeoJSON al mapa](https://leafletjs.com/examples/geojson/).
