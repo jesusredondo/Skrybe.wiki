@@ -13,6 +13,9 @@ La opción elegida es GeoJSON, las rutas estarán referenciadas como **LineStrin
 
 * Subir las rutas al servidor.
 
-* ¿Cómo convertir otros formatos a GeoJSON?: El siguiente repositorio mantiene una librería para realizar este tipo de conversiones que puede ejecutarse con Node.js: https://github.com/tmcw/togeojson
+* ¿Cómo convertir otros formatos a GeoJSON?: El siguiente repositorio mantiene una librería para realizar este tipo de conversiones que puede ejecutarse con Node.js: https://github.com/tmcw/togeojson --> [Tiene NPM](https://www.npmjs.com/package/@tmcw/togeojson) .  
+
+Añadimos una dependencia mas, [xmldom](https://www.npmjs.com/package/xmldom) para pasar de un fichero a un DOM y poder emplear la librería anterior.
+
 
 * Mostrar las rutas en un mapa. De nuevo varias opciones (Leaflet, Google Maps, Mapbox...) Parece que la opción sencilla y gratuita es Leaflet, especialmente con el tutorial de añadir [GeoJSON al mapa](https://leafletjs.com/examples/geojson/).
